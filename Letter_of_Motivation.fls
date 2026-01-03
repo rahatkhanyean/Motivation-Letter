@@ -1,0 +1,110 @@
+PWD d:\Personal\Assessment - UAB\Motivation-Letter
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
+INPUT d:\Personal\Assessment - UAB\Motivation-Letter\Letter_of_Motivation.tex
+OUTPUT Letter_of_Motivation.log
+INPUT D:\Miktex\tex\latex\base\article.cls
+INPUT D:\Miktex\tex\latex\base\article.cls
+INPUT D:\Miktex\tex\latex\base\size11.clo
+INPUT D:\Miktex\tex\latex\base\size11.clo
+INPUT D:\Miktex\tex\latex\base\size11.clo
+INPUT D:\Miktex\fonts\tfm\public\cm\cmr10.tfm
+INPUT D:\Miktex\tex\latex\base\inputenc.sty
+INPUT D:\Miktex\tex\latex\base\inputenc.sty
+INPUT D:\Miktex\tex\latex\base\fontenc.sty
+INPUT D:\Miktex\tex\latex\base\fontenc.sty
+INPUT D:\Miktex\fonts\tfm\jknappen\ec\ecrm1095.tfm
+INPUT D:\Miktex\tex\latex\geometry\geometry.sty
+INPUT D:\Miktex\tex\latex\geometry\geometry.sty
+INPUT D:\Miktex\tex\latex\graphics\keyval.sty
+INPUT D:\Miktex\tex\latex\graphics\keyval.sty
+INPUT D:\Miktex\tex\generic\iftex\ifvtex.sty
+INPUT D:\Miktex\tex\generic\iftex\ifvtex.sty
+INPUT D:\Miktex\tex\generic\iftex\iftex.sty
+INPUT D:\Miktex\tex\generic\iftex\iftex.sty
+INPUT D:\Miktex\tex\latex\geometry\geometry.cfg
+INPUT D:\Miktex\tex\latex\geometry\geometry.cfg
+INPUT D:\Miktex\tex\latex\geometry\geometry.cfg
+INPUT D:\Miktex\tex\latex\hyperref\hyperref.sty
+INPUT D:\Miktex\tex\latex\hyperref\hyperref.sty
+INPUT D:\Miktex\tex\generic\infwarerr\infwarerr.sty
+INPUT D:\Miktex\tex\generic\infwarerr\infwarerr.sty
+INPUT D:\Miktex\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT D:\Miktex\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT D:\Miktex\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT D:\Miktex\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT D:\Miktex\tex\generic\pdfescape\pdfescape.sty
+INPUT D:\Miktex\tex\generic\pdfescape\pdfescape.sty
+INPUT D:\Miktex\tex\generic\ltxcmds\ltxcmds.sty
+INPUT D:\Miktex\tex\generic\ltxcmds\ltxcmds.sty
+INPUT D:\Miktex\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT D:\Miktex\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT D:\Miktex\tex\latex\hycolor\hycolor.sty
+INPUT D:\Miktex\tex\latex\hycolor\hycolor.sty
+INPUT D:\Miktex\tex\latex\letltxmacro\letltxmacro.sty
+INPUT D:\Miktex\tex\latex\letltxmacro\letltxmacro.sty
+INPUT D:\Miktex\tex\latex\auxhook\auxhook.sty
+INPUT D:\Miktex\tex\latex\auxhook\auxhook.sty
+INPUT D:\Miktex\tex\latex\hyperref\nameref.sty
+INPUT D:\Miktex\tex\latex\hyperref\nameref.sty
+INPUT D:\Miktex\tex\latex\refcount\refcount.sty
+INPUT D:\Miktex\tex\latex\refcount\refcount.sty
+INPUT D:\Miktex\tex\generic\gettitlestring\gettitlestring.sty
+INPUT D:\Miktex\tex\generic\gettitlestring\gettitlestring.sty
+INPUT D:\Miktex\tex\latex\kvoptions\kvoptions.sty
+INPUT D:\Miktex\tex\latex\kvoptions\kvoptions.sty
+INPUT D:\Miktex\tex\latex\etoolbox\etoolbox.sty
+INPUT D:\Miktex\tex\latex\etoolbox\etoolbox.sty
+INPUT D:\Miktex\tex\latex\hyperref\pd1enc.def
+INPUT D:\Miktex\tex\latex\hyperref\pd1enc.def
+INPUT D:\Miktex\tex\latex\hyperref\pd1enc.def
+INPUT D:\Miktex\tex\generic\intcalc\intcalc.sty
+INPUT D:\Miktex\tex\generic\intcalc\intcalc.sty
+INPUT D:\Miktex\tex\latex\hyperref\puenc.def
+INPUT D:\Miktex\tex\latex\hyperref\puenc.def
+INPUT D:\Miktex\tex\latex\hyperref\puenc.def
+INPUT D:\Miktex\tex\latex\url\url.sty
+INPUT D:\Miktex\tex\latex\url\url.sty
+INPUT D:\Miktex\tex\generic\bitset\bitset.sty
+INPUT D:\Miktex\tex\generic\bitset\bitset.sty
+INPUT D:\Miktex\tex\generic\bigintcalc\bigintcalc.sty
+INPUT D:\Miktex\tex\generic\bigintcalc\bigintcalc.sty
+INPUT D:\Miktex\tex\generic\atbegshi\atbegshi.sty
+INPUT D:\Miktex\tex\latex\base\atbegshi-ltx.sty
+INPUT D:\Miktex\tex\latex\base\atbegshi-ltx.sty
+INPUT D:\Miktex\tex\latex\hyperref\hpdftex.def
+INPUT D:\Miktex\tex\latex\hyperref\hpdftex.def
+INPUT D:\Miktex\tex\latex\hyperref\hpdftex.def
+INPUT D:\Miktex\tex\latex\atveryend\atveryend.sty
+INPUT D:\Miktex\tex\latex\base\atveryend-ltx.sty
+INPUT D:\Miktex\tex\latex\base\atveryend-ltx.sty
+INPUT D:\Miktex\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT D:\Miktex\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT D:\Miktex\tex\generic\uniquecounter\uniquecounter.sty
+INPUT D:\Miktex\tex\generic\uniquecounter\uniquecounter.sty
+INPUT D:\Miktex\tex\latex\l3backend\l3backend-pdftex.def
+INPUT D:\Miktex\tex\latex\l3backend\l3backend-pdftex.def
+INPUT .\Letter_of_Motivation.aux
+INPUT .\Letter_of_Motivation.aux
+INPUT Letter_of_Motivation.aux
+OUTPUT Letter_of_Motivation.aux
+INPUT .\Letter_of_Motivation.out
+INPUT .\Letter_of_Motivation.out
+INPUT Letter_of_Motivation.out
+INPUT Letter_of_Motivation.out
+INPUT .\Letter_of_Motivation.out
+INPUT .\Letter_of_Motivation.out
+OUTPUT Letter_of_Motivation.out
+OUTPUT Letter_of_Motivation.pdf
+INPUT D:\Miktex\fonts\tfm\jknappen\ec\ecrm1440.tfm
+INPUT D:\Miktex\fonts\tfm\jknappen\ec\ecbx1440.tfm
+INPUT D:\Miktex\fonts\tfm\jknappen\ec\ecbx1095.tfm
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
+INPUT Letter_of_Motivation.aux
+INPUT .\Letter_of_Motivation.out
+INPUT .\Letter_of_Motivation.out
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm1095.pk
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm1095.pk
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1095.pk
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1095.pk
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1440.pk
+INPUT C:\Users\Rahat Khan\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1440.pk
